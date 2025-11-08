@@ -1,0 +1,81 @@
+# Introduction to Programming
+
+## Assignment 03 - Selection
+
+Submission:
+
+Please submit one .java file for each task (2 files in total). DO NOT ZIP YOUR FILE.
+
+Knowledge Points of This Assignment:
+1. How to use selection
+   1. if...else if...else
+   2. conditional operator
+   3. switch...case
+   4. switch...case expression
+
+## 1. Task 1
+
+Write a static method `isLeapYear(int year)` that takes a year
+and checks if the year is a leap year or not.
+
+The algorithm to determine if a year is a leap year
+is as follows: Every year that is exactly divisible
+by four is a leap year, except for years that are
+exactly divisible by 100, but these centurial years
+are leap years, if they are exactly divisible by 400.
+
+For example:
+2024 is a leap year since it can be divided by four, and it cannot be divided by 100
+2100 is not a leap year, since even though it can be divided by four, it can also be divided by 100 and cannot be divided by 400
+2000 is a leap year since it can be divided by four, even it can be divided by 100, it can also be divided by 400.
+
+Write unit testing to test this method.
+
+## 2. Task 2
+
+Write a static method `checkNumOfDays(int year, int month)` that takes a year and a month,
+and returns the number of days in that month of that year.
+You must use the method you write in Task 1 to check if the year
+is leap or not for Feb. If the month is invalid, returns 0.
+
+For example
+    checkNumOfDays(2000, 2) -> 29
+    checkNumOfDays(2025, 2) -> 28
+    checkNumOfDays(2025, 1) -> 31
+    checkNumOfDays(2025, 4) -> 30
+    checkNumOfDays(2025, 13) -> 0
+
+Write unit testing to test this method.
+
+## 3. Task 3
+
+Create a class `Calculator` that contains:
+### 1 Data Members:
+
+1. `num1`
+2. `num2`
+3. `operator`
+4. `result`
+
+### 2 Methods:
+Note: you MUST use lombok for methods that can be generated.
+
+1. A constructor with `num1`, `num2` and `operator`,
+you MUST call method `calcResult()` in step 6 to initialize the `result` in this constructor
+
+2. toString() that prints a formula `num1 operator num2 = result`
+such as `3.14 * 2.0 = 6.28` (No formatting is required)
+
+3. getters and setters (getters for everything,
+setters for only `num1`, `num2` and `operator` only,
+setters must also recalculate the result)
+
+4. a method `calcResult()` to calculate the result
+based on `num1`, `num2` and `operator` and returns it.
+This method should support `+`, `-`, `*`, `\`, `%`,
+and return `Double.NaN` if the user inputs anything else.
+
+
+In `main()`:
+1. create a calculator object, with valid `num1`, `num2` and `operator`, and print the object.
+2. use setter to change the `operator` to anything that is invalid, and print the object.
